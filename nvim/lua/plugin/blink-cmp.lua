@@ -21,6 +21,13 @@ blink_cmp.setup({
   completion = {
     -- 'full' fuzzy match on the text before _and_ after the cursor
     keyword = { range = "full" },
+    -- manage behavior when selecting items
+    list = {
+      selection = {
+        preselect = true,
+        auto_insert = true,
+      },
+    },
     menu = {
       auto_show = true,
       draw = {
@@ -41,11 +48,11 @@ blink_cmp.setup({
   signature = { enabled = true },
   keymap = {
     preset = "super-tab",
-    -- ONLY accept/fill the selection when pressing Enter
-    ['<CR>'] = { 'accept', 'fallback' },
     -- Use Tab and Shift-Tab to move up and down the menu safely
     ["<Tab>"] = { "select_next", "fallback" },
     ['<S-Tab>'] = { 'select_prev', 'fallback' }
+    -- ONLY accept/fill the selection when pressing Enter
+    --['<CR>'] = { 'accept', 'fallback' },
   },
 })
 
