@@ -36,7 +36,7 @@ opt.laststatus = 3            -- Set global statusline
 opt.cmdheight=2               -- Cmd line height
 opt.winborder= 'rounded'      -- Enable borders on floating window
 
-----------------------------------------------------------
+-----------------------------------------------------------
 -- Tabs, indent
 -----------------------------------------------------------
 opt.expandtab = true        -- Use spaces instead of tabs
