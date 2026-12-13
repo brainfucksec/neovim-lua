@@ -103,7 +103,7 @@ Path for LSP configs `lsp/*.lua` files. See: [Lsp - CONFIG](https://neovim.io/do
 
 ## Installation
 
-1. Install [Neovim v0.12.x](https://github.com/neovim/neovim/releases/latest).
+1. Install [Neovim v0.13.x](https://github.com/neovim/neovim/releases/latest).
 
     - See: [neovim.io/doc/install/](https://neovim.io/doc/install/)
 

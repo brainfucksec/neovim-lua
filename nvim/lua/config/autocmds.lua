@@ -18,19 +18,17 @@ augroup('YankHighlight', { clear = true })
 autocmd('TextYankPost', {
   group = 'YankHighlight',
   callback = function()
-    vim.highlight.on_yank({ higroup = 'IncSearch', timeout = '1000' })
+    vim.highlight.on_yank({ higroup = 'IncSearch', timeout = 1000 })
   end
 })
 
 -- Remove whitespace on save
 autocmd('BufWritePre', {
-  pattern = '',
   command = ":%s/\\s\\+$//e"
 })
 
 -- Don't auto commenting new lines
 autocmd('BufEnter', {
-  pattern = '',
   command = 'set fo-=c fo-=r fo-=o'
 })
 
@@ -60,10 +58,10 @@ autocmd('FileType', {
 -- Terminal settings
 -----------------------------------------------------------
 
--- Open a Terminal on the right tab
-autocmd('CmdlineEnter', {
-  command = 'command! Term :botright vsplit term://$SHELL'
-})
+-- Open a terminal in a vertical split on the right
+vim.api.nvim_create_user_command('Term', function()
+  vim.cmd('botright vsplit term://' .. vim.env.SHELL)
+end, {})
 
 -- Enter insert mode when switching to terminal
 autocmd('TermOpen', {
@@ -71,7 +69,6 @@ autocmd('TermOpen', {
 })
 
 autocmd('TermOpen', {
-  pattern = '',
   command = 'startinsert'
 })
 
