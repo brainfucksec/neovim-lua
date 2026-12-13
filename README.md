@@ -19,9 +19,9 @@ Neovim KISS configuration with Lua and LSP
 * [Keymaps](#keymaps)
 * [Configuration Check](#configuration-check)
 * [Screenshots](#screenshots)
-* [Guides and Resources](#guides-and-resources)
-* [Other Neovim Lua Project](#other-neovim-lua-projects)
+* [Neovim Guides and Resources](#neovim-guides-and-resources)
 * [Lua Resources](#lua-resources)
+* [Lua Neovim Docs](#neovim-lua-docs)
 * [Disclaimer](#disclaimer)
 * [Thanks to](#thanks-to)
 
@@ -325,7 +325,7 @@ Note: Screenshots may be out of date compared to the actual setup.
 
 * [Lua 5.4 Reference Manual](https://www.lua.org/manual/5.5/)
 
-## Neovim Lua Docs
+## Lua Neovim Docs
 
 * [Lua - Neovim docs](https://neovim.io/doc/user/lua.html)
 
