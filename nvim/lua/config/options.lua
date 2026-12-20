@@ -6,59 +6,56 @@
 -- See: https://neovim.io/doc/user/vim_diff.html
 -- [2] Defaults - *nvim-defaults*
 
-local g = vim.g       -- Global variables
-local opt = vim.opt   -- Set options (lua list/map-like)
-
 -----------------------------------------------------------
 -- General
 -----------------------------------------------------------
-opt.mouse = 'a'                       -- Enable mouse support
-opt.clipboard = 'unnamedplus'         -- Copy/paste to system clipboard
-opt.swapfile = false                  -- Don't use swapfile
-opt.completeopt = 'menuone,noinsert,noselect'  -- Autocomplete options
+vim.opt.mouse = 'a'                       -- Enable mouse support
+vim.opt.clipboard = 'unnamedplus'         -- Copy/paste to system clipboard
+vim.opt.swapfile = false                  -- Don't use swapfile
+vim.opt.completeopt = 'menuone,noinsert,noselect'  -- Autocomplete options
 
 -----------------------------------------------------------
 -- UI settings
 -----------------------------------------------------------
-opt.cursorline = true         -- Highlight current line
-opt.cursorlineopt = "number"  -- Highlight current line number
-opt.number = true             -- Show line number
-opt.showmatch = true          -- Highlight matching parenthesis
-opt.foldmethod = 'marker'     -- Enable folding (default 'foldmarker')
-opt.colorcolumn = '80'        -- Line lenght marker at 80 columns
-opt.splitright = true         -- Vertical split to the right
-opt.splitbelow = true         -- Horizontal split to the bottom
-opt.ignorecase = true         -- Ignore case letters when search
-opt.smartcase = true          -- Ignore lowercase for the whole pattern
-opt.linebreak = true          -- Wrap on word boundary
-opt.termguicolors = true      -- Enable 24-bit RGB colors
-opt.laststatus = 3            -- Set global statusline
-opt.cmdheight=2               -- Cmd line height
-opt.winborder= 'rounded'      -- Enable borders on floating window
+vim.opt.cursorline = true         -- Highlight current line
+vim.opt.cursorlineopt = "number"  -- Highlight current line number
+vim.opt.number = true             -- Show line number
+vim.opt.showmatch = true          -- Highlight matching parenthesis
+vim.opt.foldmethod = 'marker'     -- Enable folding (default 'foldmarker')
+vim.opt.colorcolumn = '80'        -- Line lenght marker at 80 columns
+vim.opt.splitright = true         -- Vertical split to the right
+vim.opt.splitbelow = true         -- Horizontal split to the bottom
+vim.opt.ignorecase = true         -- Ignore case letters when search
+vim.opt.smartcase = true          -- Ignore lowercase for the whole pattern
+vim.opt.linebreak = true          -- Wrap on word boundary
+vim.opt.termguicolors = true      -- Enable 24-bit RGB colors
+vim.opt.laststatus = 3            -- Set global statusline
+vim.opt.cmdheight=2               -- Cmd line height
+vim.opt.winborder= 'rounded'      -- Enable borders on floating window
 
 -----------------------------------------------------------
 -- Tabs, indent
 -----------------------------------------------------------
-opt.expandtab = true        -- Use spaces instead of tabs
-opt.tabstop = 4             -- Number of spaces for a tab
-opt.softtabstop = 4         -- Number of spaces for a tab when editing
-opt.shiftwidth = 4          -- Number of spaces when autoindent
-opt.smartindent = true      -- Autoindent new lines
+vim.opt.expandtab = true        -- Use spaces instead of tabs
+vim.opt.tabstop = 4             -- Number of spaces for a tab
+vim.opt.softtabstop = 4         -- Number of spaces for a tab when editing
+vim.opt.shiftwidth = 4          -- Number of spaces when autoindent
+vim.opt.smartindent = true      -- Autoindent new lines
 
 -----------------------------------------------------------
 -- Memory, CPU
 -----------------------------------------------------------
-opt.hidden = true           -- Enable background buffers
-opt.history = 100           -- Remember N lines in history
-opt.lazyredraw = true       -- Faster scrolling
-opt.synmaxcol = 240         -- Max column for syntax highlight
-opt.updatetime = 250        -- ms to wait for trigger an event
+vim.opt.hidden = true           -- Enable background buffers
+vim.opt.history = 100           -- Remember N lines in history
+vim.opt.lazyredraw = true       -- Faster scrolling
+vim.opt.synmaxcol = 240         -- Max column for syntax highlight
+vim.opt.updatetime = 250        -- ms to wait for trigger an event
 
 -----------------------------------------------------------
 -- Startup
 -----------------------------------------------------------
 -- Disable nvim intro
-opt.shortmess:append "sI"
+vim.opt.shortmess:append "sI"
 
 -- Disable builtin plugins
 local disabled_built_ins = {
@@ -90,7 +87,7 @@ local disabled_built_ins = {
 }
 
 for _, plugin in pairs(disabled_built_ins) do
-   g["loaded_" .. plugin] = 1
+   vim.g["loaded_" .. plugin] = 1
 end
 
 -- Enable new UI (ui2)
